@@ -308,6 +308,7 @@ h1 span{ color: #0414f0; }
 
 .glass.card-section {
     width: 100%;
+    height: auto;
 }
 
 .about-flex {
@@ -470,6 +471,10 @@ h1 span{ color: #0414f0; }
     gap: 1.5rem !important; /* Increases horizontal space between tech icons */
 }
 
+#skill{
+    padding-bottom: 5rem !important;
+}
+
 .card-section {
     padding: 1rem !important; 
 }
@@ -477,8 +482,7 @@ h1 span{ color: #0414f0; }
 .card-header {
     display: flex;          
     align-items: center;    
-    gap: 12px;              
-    margin-bottom: 20px;    
+    gap: 12px;  
 }
 
 .card-header i {
@@ -487,25 +491,22 @@ h1 span{ color: #0414f0; }
 }
 
 .card-header h2 {
-    margin: 0;              
     font-size: 2.5rem ;
+    margin-bottom: 0;  
 }
 /* Container Spacing */
 .skills-wrapper {
-    display: flex;
     flex-direction: column;
-    gap: 2rem;
-    padding: 10px;
+    padding-bottom:10%;
 }
 
 /* Category Label (Neon Green accent) */
 .skill-cat label {
     display: block;
     color: #10b981; 
-    font-size: 0.85rem;
+    font-size: 1rem;
     font-weight: 700;
     text-transform: uppercase;
-    margin-bottom: 15px;
     letter-spacing: 1px;
 }
 
@@ -549,11 +550,12 @@ h1 span{ color: #0414f0; }
 /* ================= EXPERIENCE SECTION ================= */
 
 .experience {
-    padding: 10px ;
+    margin: auto;
+    margin-top: 10%;
 }
 
 .experience-card-header i {
-    font-size: 2.8rem ;      
+    font-size: 3rem ;      
     color: #0414f0; 
 }
 
